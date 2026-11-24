@@ -1,5 +1,5 @@
 {
-  "last_update": "23/11/2026 14:07:08",
+  "last_update": "24/11/2026 14:40:51",
   "servers": {
     ".BR": {
       "brs1": {
@@ -219,6 +219,53 @@
           {
             "title": "Ranking Pontos",
             "path": "Resultados/.BR/brc2/Tribes/mapa_top15_tribos_brc2.png"
+          }
+        ]
+      },
+      "br147": {
+        "name": "BR147",
+        "players": [
+          {
+            "title": "Dominância K",
+            "path": "Resultados/.BR/br147/Players/mapa_top15_dominancia_jogadores_K_br147.png"
+          },
+          {
+            "title": "Ranking Pontos",
+            "path": "Resultados/.BR/br147/Players/mapa_top15_jogadores_br147.png"
+          },
+          {
+            "title": "Ranking ODA",
+            "path": "Resultados/.BR/br147/Players/mapa_top15_oda_jogadores_br147.png"
+          },
+          {
+            "title": "Ranking ODD",
+            "path": "Resultados/.BR/br147/Players/mapa_top15_odd_jogadores_br147.png"
+          },
+          {
+            "title": "Ranking ODS",
+            "path": "Resultados/.BR/br147/Players/mapa_top15_ods_jogadores_br147.png"
+          },
+          {
+            "title": "Média de Noblagens",
+            "path": "Resultados/.BR/br147/Players/mapa_top15_xgoal_jogadores_br147.png"
+          }
+        ],
+        "tribes": [
+          {
+            "title": "Dominância K",
+            "path": "Resultados/.BR/br147/Tribes/mapa_top15_dominancia_K_br147.png"
+          },
+          {
+            "title": "Ranking ODA",
+            "path": "Resultados/.BR/br147/Tribes/mapa_top15_oda_tribos_br147.png"
+          },
+          {
+            "title": "Ranking ODD",
+            "path": "Resultados/.BR/br147/Tribes/mapa_top15_odd_tribos_br147.png"
+          },
+          {
+            "title": "Ranking Pontos",
+            "path": "Resultados/.BR/br147/Tribes/mapa_top15_tribos_br147.png"
           }
         ]
       },
@@ -1266,6 +1313,100 @@
           {
             "title": "Ranking Pontos",
             "path": "Resultados/.DS/dec1/Tribes/mapa_top15_tribos_dec1.png"
+          }
+        ]
+      },
+      "de263": {
+        "name": "DE263",
+        "players": [
+          {
+            "title": "Dominância K",
+            "path": "Resultados/.DS/de263/Players/mapa_top15_dominancia_jogadores_K_de263.png"
+          },
+          {
+            "title": "Ranking Pontos",
+            "path": "Resultados/.DS/de263/Players/mapa_top15_jogadores_de263.png"
+          },
+          {
+            "title": "Ranking ODA",
+            "path": "Resultados/.DS/de263/Players/mapa_top15_oda_jogadores_de263.png"
+          },
+          {
+            "title": "Ranking ODD",
+            "path": "Resultados/.DS/de263/Players/mapa_top15_odd_jogadores_de263.png"
+          },
+          {
+            "title": "Ranking ODS",
+            "path": "Resultados/.DS/de263/Players/mapa_top15_ods_jogadores_de263.png"
+          },
+          {
+            "title": "Média de Noblagens",
+            "path": "Resultados/.DS/de263/Players/mapa_top15_xgoal_jogadores_de263.png"
+          }
+        ],
+        "tribes": [
+          {
+            "title": "Dominância K",
+            "path": "Resultados/.DS/de263/Tribes/mapa_top15_dominancia_K_de263.png"
+          },
+          {
+            "title": "Ranking ODA",
+            "path": "Resultados/.DS/de263/Tribes/mapa_top15_oda_tribos_de263.png"
+          },
+          {
+            "title": "Ranking ODD",
+            "path": "Resultados/.DS/de263/Tribes/mapa_top15_odd_tribos_de263.png"
+          },
+          {
+            "title": "Ranking Pontos",
+            "path": "Resultados/.DS/de263/Tribes/mapa_top15_tribos_de263.png"
+          }
+        ]
+      },
+      "de262": {
+        "name": "DE262",
+        "players": [
+          {
+            "title": "Dominância K",
+            "path": "Resultados/.DS/de262/Players/mapa_top15_dominancia_jogadores_K_de262.png"
+          },
+          {
+            "title": "Ranking Pontos",
+            "path": "Resultados/.DS/de262/Players/mapa_top15_jogadores_de262.png"
+          },
+          {
+            "title": "Ranking ODA",
+            "path": "Resultados/.DS/de262/Players/mapa_top15_oda_jogadores_de262.png"
+          },
+          {
+            "title": "Ranking ODD",
+            "path": "Resultados/.DS/de262/Players/mapa_top15_odd_jogadores_de262.png"
+          },
+          {
+            "title": "Ranking ODS",
+            "path": "Resultados/.DS/de262/Players/mapa_top15_ods_jogadores_de262.png"
+          },
+          {
+            "title": "Média de Noblagens",
+            "path": "Resultados/.DS/de262/Players/mapa_top15_xgoal_jogadores_de262.png"
+          }
+        ],
+        "tribes": [
+          {
+            "title": "Dominância K",
+            "path": "Resultados/.DS/de262/Tribes/mapa_top15_dominancia_K_de262.png"
+          },
+          {
+            "title": "Ranking ODA",
+            "path": "Resultados/.DS/de262/Tribes/mapa_top15_oda_tribos_de262.png"
+          },
+          {
+            "title": "Ranking ODD",
+            "path": "Resultados/.DS/de262/Tribes/mapa_top15_odd_tribos_de262.png"
+          },
+          {
+            "title": "Ranking Pontos",
+            "path": "Resultados/.DS/de262/Tribes/mapa_top15_tribos_de262.png"
           }
         ]
       },
@@ -3580,6 +3721,53 @@
           {
             "title": "Ranking Pontos",
             "path": "Resultados/.PT/ptc1/Tribes/mapa_top15_tribos_ptc1.png"
+          }
+        ]
+      },
+      "pt119": {
+        "name": "PT119",
+        "players": [
+          {
+            "title": "Dominância K",
+            "path": "Resultados/.PT/pt119/Players/mapa_top15_dominancia_jogadores_K_pt119.png"
+          },
+          {
+            "title": "Ranking Pontos",
+            "path": "Resultados/.PT/pt119/Players/mapa_top15_jogadores_pt119.png"
+          },
+          {
+            "title": "Ranking ODA",
+            "path": "Resultados/.PT/pt119/Players/mapa_top15_oda_jogadores_pt119.png"
+          },
+          {
+            "title": "Ranking ODD",
+            "path": "Resultados/.PT/pt119/Players/mapa_top15_odd_jogadores_pt119.png"
+          },
+          {
+            "title": "Ranking ODS",
+            "path": "Resultados/.PT/pt119/Players/mapa_top15_ods_jogadores_pt119.png"
+          },
+          {
+            "title": "Média de Noblagens",
+            "path": "Resultados/.PT/pt119/Players/mapa_top15_xgoal_jogadores_pt119.png"
+          }
+        ],
+        "tribes": [
+          {
+            "title": "Dominância K",
+            "path": "Resultados/.PT/pt119/Tribes/mapa_top15_dominancia_K_pt119.png"
+          },
+          {
+            "title": "Ranking ODA",
+            "path": "Resultados/.PT/pt119/Tribes/mapa_top15_oda_tribos_pt119.png"
+          },
+          {
+            "title": "Ranking ODD",
+            "path": "Resultados/.PT/pt119/Tribes/mapa_top15_odd_tribos_pt119.png"
+          },
+          {
+            "title": "Ranking Pontos",
+            "path": "Resultados/.PT/pt119/Tribes/mapa_top15_tribos_pt119.png"
           }
         ]
       },
