@@ -1,5 +1,5 @@
 {
-  "last_update": "27/11/2026 13:26:31",
+  "last_update": "28/11/2026 12:44:46",
   "servers": {
     ".BR": {
       "brs1": {
@@ -1353,6 +1353,14 @@
           }
         ],
         "tribes": [
+          {
+            "title": "Análise Tática (Dinâmica)",
+            "path": "Resultados/.DS/de263/Tribes/mapa_conquest_hotspot_de263.png"
+          },
+          {
+            "title": "Conquistas (24h)",
+            "path": "Resultados/.DS/de263/Tribes/mapa_top15_conquistas_de263.png"
+          },
           {
             "title": "Dominância K",
             "path": "Resultados/.DS/de263/Tribes/mapa_top15_dominancia_K_de263.png"
