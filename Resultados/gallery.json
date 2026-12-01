@@ -1,5 +1,5 @@
 {
-  "last_update": "29/11/2026 12:56:04",
+  "last_update": "01/12/2026 22:18:43",
   "servers": {
     ".BR": {
       "brs1": {
@@ -2887,6 +2887,14 @@
           }
         ],
         "tribes": [
+          {
+            "title": "Análise Tática (Dinâmica)",
+            "path": "Resultados/.NET/en159/Tribes/mapa_conquest_hotspot_en159.png"
+          },
+          {
+            "title": "Conquistas (24h)",
+            "path": "Resultados/.NET/en159/Tribes/mapa_top15_conquistas_en159.png"
+          },
           {
             "title": "Dominância K",
             "path": "Resultados/.NET/en159/Tribes/mapa_top15_dominancia_K_en159.png"
