@@ -1,0 +1,656 @@
+{
+  "players": [
+    {
+      "rank": 11258448,
+      "name": 2981346,
+      "pts": 950,
+      "villages": 14
+    },
+    {
+      "rank": 10964351,
+      "name": 2737215,
+      "pts": 935,
+      "villages": 14
+    },
+    {
+      "rank": 6950536,
+      "name": 848874230,
+      "pts": 712,
+      "villages": 14
+    },
+    {
+      "rank": 6379174,
+      "name": 848958655,
+      "pts": 687,
+      "villages": 14
+    },
+    {
+      "rank": 5783448,
+      "name": 3078821,
+      "pts": 565,
+      "villages": 14
+    },
+    {
+      "rank": 3984006,
+      "name": 3079191,
+      "pts": 383,
+      "villages": 14
+    },
+    {
+      "rank": 3699277,
+      "name": 2307927,
+      "pts": 380,
+      "villages": 14
+    },
+    {
+      "rank": 3619283,
+      "name": 619027,
+      "pts": 369,
+      "villages": 14
+    },
+    {
+      "rank": 3255431,
+      "name": 2101821,
+      "pts": 330,
+      "villages": 14
+    },
+    {
+      "rank": 3089928,
+      "name": 760201,
+      "pts": 306,
+      "villages": 14
+    },
+    {
+      "rank": 2750662,
+      "name": 2980677,
+      "pts": 264,
+      "villages": 14
+    },
+    {
+      "rank": 2640540,
+      "name": 2159543,
+      "pts": 252,
+      "villages": 14
+    },
+    {
+      "rank": 2422533,
+      "name": 84982,
+      "pts": 246,
+      "villages": 14
+    },
+    {
+      "rank": 2410573,
+      "name": 3108439,
+      "pts": 283,
+      "villages": 14
+    },
+    {
+      "rank": 2373698,
+      "name": 848958540,
+      "pts": 258,
+      "villages": 14
+    },
+    {
+      "rank": 2341030,
+      "name": 848948970,
+      "pts": 242,
+      "villages": 14
+    },
+    {
+      "rank": 2338705,
+      "name": 848898150,
+      "pts": 330,
+      "villages": 14
+    },
+    {
+      "rank": 2290689,
+      "name": 2779792,
+      "pts": 215,
+      "villages": 14
+    },
+    {
+      "rank": 2186888,
+      "name": 3163526,
+      "pts": 220,
+      "villages": 14
+    },
+    {
+      "rank": 2030093,
+      "name": 848984667,
+      "pts": 215,
+      "villages": 14
+    },
+    {
+      "rank": 2008714,
+      "name": 1986759,
+      "pts": 221,
+      "villages": 14
+    },
+    {
+      "rank": 2002405,
+      "name": 1403707,
+      "pts": 205,
+      "villages": 14
+    },
+    {
+      "rank": 1904139,
+      "name": 2590148,
+      "pts": 193,
+      "villages": 14
+    },
+    {
+      "rank": 1607711,
+      "name": 849033966,
+      "pts": 202,
+      "villages": 14
+    },
+    {
+      "rank": 1590971,
+      "name": 2313046,
+      "pts": 179,
+      "villages": 194
+    },
+    {
+      "rank": 1444316,
+      "name": 848901793,
+      "pts": 163,
+      "villages": 14
+    },
+    {
+      "rank": 1374274,
+      "name": 849079115,
+      "pts": 165,
+      "villages": 122
+    },
+    {
+      "rank": 1345517,
+      "name": 1312629,
+      "pts": 176,
+      "villages": 122
+    },
+    {
+      "rank": 1225488,
+      "name": 849037794,
+      "pts": 171,
+      "villages": 14
+    },
+    {
+      "rank": 1103577,
+      "name": 2789015,
+      "pts": 108,
+      "villages": 14
+    },
+    {
+      "rank": 1062136,
+      "name": 2708736,
+      "pts": 125,
+      "villages": 14
+    },
+    {
+      "rank": 1056248,
+      "name": 2572657,
+      "pts": 108,
+      "villages": 14
+    },
+    {
+      "rank": 1007833,
+      "name": 849041483,
+      "pts": 106,
+      "villages": 14
+    },
+    {
+      "rank": 982608,
+      "name": 2765973,
+      "pts": 104,
+      "villages": 14
+    },
+    {
+      "rank": 974672,
+      "name": 2477125,
+      "pts": 103,
+      "villages": 196
+    },
+    {
+      "rank": 973731,
+      "name": 849034074,
+      "pts": 117,
+      "villages": 196
+    },
+    {
+      "rank": 891644,
+      "name": 849081369,
+      "pts": 118,
+      "villages": 196
+    },
+    {
+      "rank": 886402,
+      "name": 848989012,
+      "pts": 93,
+      "villages": 14
+    },
+    {
+      "rank": 874517,
+      "name": 2152982,
+      "pts": 90,
+      "villages": 14
+    },
+    {
+      "rank": 859405,
+      "name": 2127285,
+      "pts": 103,
+      "villages": 196
+    },
+    {
+      "rank": 820533,
+      "name": 2843202,
+      "pts": 121,
+      "villages": 14
+    },
+    {
+      "rank": 783965,
+      "name": 849039935,
+      "pts": 109,
+      "villages": 49
+    },
+    {
+      "rank": 744850,
+      "name": 2636711,
+      "pts": 90,
+      "villages": 14
+    },
+    {
+      "rank": 727690,
+      "name": 849076806,
+      "pts": 97,
+      "villages": 196
+    },
+    {
+      "rank": 721817,
+      "name": 2604754,
+      "pts": 149,
+      "villages": 122
+    },
+    {
+      "rank": 709775,
+      "name": 2287846,
+      "pts": 88,
+      "villages": 14
+    },
+    {
+      "rank": 678232,
+      "name": 848986025,
+      "pts": 77,
+      "villages": 122
+    },
+    {
+      "rank": 650596,
+      "name": 2059928,
+      "pts": 90,
+      "villages": 122
+    },
+    {
+      "rank": 646734,
+      "name": 848997468,
+      "pts": 63,
+      "villages": 14
+    },
+    {
+      "rank": 620193,
+      "name": 849084648,
+      "pts": 77,
+      "villages": 196
+    }
+  ],
+  "tribes": [
+    {
+      "rank": 103888503,
+      "name": 14,
+      "tag": "-Muffins and Cookies.",
+      "pts": 40,
+      "villages": 103888503
+    },
+    {
+      "rank": 11528569,
+      "name": 196,
+      "tag": "VT@ SuicideSquad",
+      "pts": 40,
+      "villages": 11528569
+    },
+    {
+      "rank": 8673252,
+      "name": 122,
+      "tag": "Dire Wolf Pack",
+      "pts": 25,
+      "villages": 8673252
+    },
+    {
+      "rank": 4176774,
+      "name": 338,
+      "tag": "A Resistência",
+      "pts": 34,
+      "villages": 4176774
+    },
+    {
+      "rank": 2335936,
+      "name": 49,
+      "tag": "-Muffins and Cookies",
+      "pts": 8,
+      "villages": 2335936
+    },
+    {
+      "rank": 1634488,
+      "name": 194,
+      "tag": "CemRosto",
+      "pts": 2,
+      "villages": 1634488
+    },
+    {
+      "rank": 682514,
+      "name": 218,
+      "tag": "Império dos Dragões",
+      "pts": 13,
+      "villages": 682514
+    },
+    {
+      "rank": 779371,
+      "name": 1,
+      "tag": "Guerreiros Tribais e Favaianos 2",
+      "pts": 23,
+      "villages": 779371
+    },
+    {
+      "rank": 579894,
+      "name": 237,
+      "tag": "L O Y A L T Y",
+      "pts": 30,
+      "villages": 579894
+    },
+    {
+      "rank": 850886,
+      "name": 9,
+      "tag": "Guerreiros Tribais e Favaianos 1",
+      "pts": 13,
+      "villages": 850886
+    },
+    {
+      "rank": 276826,
+      "name": 173,
+      "tag": "Valhalla",
+      "pts": 20,
+      "villages": 276826
+    },
+    {
+      "rank": 416376,
+      "name": 230,
+      "tag": "FOOLS",
+      "pts": 4,
+      "villages": 416376
+    },
+    {
+      "rank": 541457,
+      "name": 348,
+      "tag": "Amigos",
+      "pts": 1,
+      "villages": 541457
+    },
+    {
+      "rank": 174634,
+      "name": 8,
+      "tag": "Tribo do Sul",
+      "pts": 19,
+      "villages": 174634
+    },
+    {
+      "rank": 164537,
+      "name": 367,
+      "tag": "Os Últimos Escuteiros",
+      "pts": 16,
+      "villages": 164537
+    },
+    {
+      "rank": 98988,
+      "name": 84,
+      "tag": "Vacilões de Pacotilha",
+      "pts": 5,
+      "villages": 98988
+    },
+    {
+      "rank": 48251,
+      "name": 175,
+      "tag": "SO NOS!",
+      "pts": 1,
+      "villages": 48251
+    },
+    {
+      "rank": 27099,
+      "name": 280,
+      "tag": "Os anjos do inferno",
+      "pts": 6,
+      "villages": 27099
+    },
+    {
+      "rank": 34171,
+      "name": 366,
+      "tag": "Desesperados",
+      "pts": 1,
+      "villages": 34171
+    },
+    {
+      "rank": 7646,
+      "name": 355,
+      "tag": "Psicopompos",
+      "pts": 5,
+      "villages": 7646
+    },
+    {
+      "rank": 10640,
+      "name": 368,
+      "tag": "Uns Tudo Outros Nada",
+      "pts": 4,
+      "villages": 10640
+    },
+    {
+      "rank": 3195,
+      "name": 281,
+      "tag": "Templar Knights",
+      "pts": 4,
+      "villages": 3195
+    },
+    {
+      "rank": 5855,
+      "name": 347,
+      "tag": "Vitória",
+      "pts": 1,
+      "villages": 5855
+    },
+    {
+      "rank": 12374,
+      "name": 301,
+      "tag": "SEMTRIBO",
+      "pts": 3,
+      "villages": 12374
+    },
+    {
+      "rank": 10824,
+      "name": 105,
+      "tag": "nan",
+      "pts": 2,
+      "villages": 10824
+    },
+    {
+      "rank": 1765,
+      "name": 361,
+      "tag": "Killer boys",
+      "pts": 2,
+      "villages": 1765
+    },
+    {
+      "rank": 72,
+      "name": 363,
+      "tag": "Bandeiras",
+      "pts": 2,
+      "villages": 72
+    },
+    {
+      "rank": 478,
+      "name": 323,
+      "tag": "Jahahah",
+      "pts": 2,
+      "villages": 478
+    },
+    {
+      "rank": 6443,
+      "name": 350,
+      "tag": "topy",
+      "pts": 2,
+      "villages": 6443
+    },
+    {
+      "rank": 4292,
+      "name": 92,
+      "tag": "solo",
+      "pts": 1,
+      "villages": 4292
+    },
+    {
+      "rank": 15015,
+      "name": 170,
+      "tag": "Malta do Bairro",
+      "pts": 2,
+      "villages": 15015
+    },
+    {
+      "rank": 1165,
+      "name": 341,
+      "tag": "bandeiras222",
+      "pts": 1,
+      "villages": 1165
+    },
+    {
+      "rank": 2048,
+      "name": 340,
+      "tag": "Assassin's",
+      "pts": 1,
+      "villages": 2048
+    },
+    {
+      "rank": 572,
+      "name": 345,
+      "tag": "Txupamisto",
+      "pts": 1,
+      "villages": 572
+    },
+    {
+      "rank": 1682,
+      "name": 357,
+      "tag": "Master",
+      "pts": 1,
+      "villages": 1682
+    },
+    {
+      "rank": 1783,
+      "name": 349,
+      "tag": "Independance Day",
+      "pts": 1,
+      "villages": 1783
+    },
+    {
+      "rank": 1394,
+      "name": 351,
+      "tag": "Nsjs",
+      "pts": 1,
+      "villages": 1394
+    },
+    {
+      "rank": 323,
+      "name": 356,
+      "tag": "HITMAN20",
+      "pts": 1,
+      "villages": 323
+    },
+    {
+      "rank": 72,
+      "name": 364,
+      "tag": "tvvv",
+      "pts": 2,
+      "villages": 72
+    },
+    {
+      "rank": 1022,
+      "name": 365,
+      "tag": "DOOM EMPIRE",
+      "pts": 1,
+      "villages": 1022
+    },
+    {
+      "rank": 3187,
+      "name": 337,
+      "tag": "Warriors",
+      "pts": 1,
+      "villages": 3187
+    },
+    {
+      "rank": 1356,
+      "name": 60,
+      "tag": "CLAUD3",
+      "pts": 1,
+      "villages": 1356
+    },
+    {
+      "rank": 36,
+      "name": 369,
+      "tag": "5j5j56j565",
+      "pts": 1,
+      "villages": 36
+    },
+    {
+      "rank": 129,
+      "name": 57,
+      "tag": "AgroLonga",
+      "pts": 1,
+      "villages": 129
+    },
+    {
+      "rank": 1566,
+      "name": 74,
+      "tag": "Old GUard",
+      "pts": 2,
+      "villages": 1566
+    },
+    {
+      "rank": 2604,
+      "name": 123,
+      "tag": "Caze Tv",
+      "pts": 1,
+      "villages": 2604
+    },
+    {
+      "rank": 1672,
+      "name": 131,
+      "tag": "Exercito De Elite",
+      "pts": 1,
+      "villages": 1672
+    },
+    {
+      "rank": 665,
+      "name": 7,
+      "tag": "Army Of Death",
+      "pts": 2,
+      "villages": 665
+    },
+    {
+      "rank": 3159,
+      "name": 143,
+      "tag": "Wars",
+      "pts": 1,
+      "villages": 3159
+    },
+    {
+      "rank": 1102,
+      "name": 216,
+      "tag": "Sigla",
+      "pts": 1,
+      "villages": 1102
+    }
+  ]
+}
