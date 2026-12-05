@@ -1,5 +1,5 @@
 {
-  "last_update": "04/12/2026 05:05:19",
+  "last_update": "05/12/2026 12:55:47",
   "servers": {
     ".BR": {
       "brs1": {
@@ -1409,6 +1409,14 @@
         ],
         "tribes": [
           {
+            "title": "Análise Tática (Dinâmica)",
+            "path": "Resultados/.DS/de262/Tribes/mapa_conquest_hotspot_de262.png"
+          },
+          {
+            "title": "Conquistas (24h)",
+            "path": "Resultados/.DS/de262/Tribes/mapa_top15_conquistas_de262.png"
+          },
+          {
             "title": "Dominância K",
             "path": "Resultados/.DS/de262/Tribes/mapa_top15_dominancia_K_de262.png"
           },
@@ -2525,6 +2533,53 @@
           {
             "title": "Ranking Pontos",
             "path": "Resultados/.NET/ens1/Tribes/mapa_top15_tribos_ens1.png"
+          }
+        ]
+      },
+      "enp20": {
+        "name": "ENP20",
+        "players": [
+          {
+            "title": "Dominância K",
+            "path": "Resultados/.NET/enp20/Players/mapa_top15_dominancia_jogadores_K_enp20.png"
+          },
+          {
+            "title": "Ranking Pontos",
+            "path": "Resultados/.NET/enp20/Players/mapa_top15_jogadores_enp20.png"
+          },
+          {
+            "title": "Ranking ODA",
+            "path": "Resultados/.NET/enp20/Players/mapa_top15_oda_jogadores_enp20.png"
+          },
+          {
+            "title": "Ranking ODD",
+            "path": "Resultados/.NET/enp20/Players/mapa_top15_odd_jogadores_enp20.png"
+          },
+          {
+            "title": "Ranking ODS",
+            "path": "Resultados/.NET/enp20/Players/mapa_top15_ods_jogadores_enp20.png"
+          },
+          {
+            "title": "Média de Noblagens",
+            "path": "Resultados/.NET/enp20/Players/mapa_top15_xgoal_jogadores_enp20.png"
+          }
+        ],
+        "tribes": [
+          {
+            "title": "Dominância K",
+            "path": "Resultados/.NET/enp20/Tribes/mapa_top15_dominancia_K_enp20.png"
+          },
+          {
+            "title": "Ranking ODA",
+            "path": "Resultados/.NET/enp20/Tribes/mapa_top15_oda_tribos_enp20.png"
+          },
+          {
+            "title": "Ranking ODD",
+            "path": "Resultados/.NET/enp20/Tribes/mapa_top15_odd_tribos_enp20.png"
+          },
+          {
+            "title": "Ranking Pontos",
+            "path": "Resultados/.NET/enp20/Tribes/mapa_top15_tribos_enp20.png"
           }
         ]
       },
