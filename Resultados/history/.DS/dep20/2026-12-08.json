@@ -1,0 +1,656 @@
+{
+  "players": [
+    {
+      "rank": 19746423,
+      "name": 8927127,
+      "pts": 1918,
+      "villages": 21
+    },
+    {
+      "rank": 16149386,
+      "name": 1577214596,
+      "pts": 2017,
+      "villages": 18
+    },
+    {
+      "rank": 15106351,
+      "name": 9544769,
+      "pts": 1472,
+      "villages": 18
+    },
+    {
+      "rank": 13356322,
+      "name": 2972046,
+      "pts": 1281,
+      "villages": 21
+    },
+    {
+      "rank": 11645676,
+      "name": 1576491434,
+      "pts": 1390,
+      "villages": 21
+    },
+    {
+      "rank": 10760618,
+      "name": 1577484474,
+      "pts": 1235,
+      "villages": 21
+    },
+    {
+      "rank": 10543026,
+      "name": 1577422997,
+      "pts": 1147,
+      "villages": 54
+    },
+    {
+      "rank": 9204403,
+      "name": 1577321151,
+      "pts": 969,
+      "villages": 18
+    },
+    {
+      "rank": 8662722,
+      "name": 1576979193,
+      "pts": 1039,
+      "villages": 21
+    },
+    {
+      "rank": 8374790,
+      "name": 1211,
+      "pts": 1123,
+      "villages": 18
+    },
+    {
+      "rank": 8039816,
+      "name": 663711,
+      "pts": 804,
+      "villages": 18
+    },
+    {
+      "rank": 7126269,
+      "name": 2944962,
+      "pts": 792,
+      "villages": 54
+    },
+    {
+      "rank": 6886398,
+      "name": 1576435917,
+      "pts": 689,
+      "villages": 18
+    },
+    {
+      "rank": 6525837,
+      "name": 1576475933,
+      "pts": 684,
+      "villages": 21
+    },
+    {
+      "rank": 6502747,
+      "name": 1576450468,
+      "pts": 851,
+      "villages": 18
+    },
+    {
+      "rank": 6420073,
+      "name": 1577382950,
+      "pts": 582,
+      "villages": 54
+    },
+    {
+      "rank": 6323830,
+      "name": 1577010966,
+      "pts": 745,
+      "villages": 18
+    },
+    {
+      "rank": 6170143,
+      "name": 1577403419,
+      "pts": 617,
+      "villages": 54
+    },
+    {
+      "rank": 6132425,
+      "name": 10192925,
+      "pts": 582,
+      "villages": 21
+    },
+    {
+      "rank": 5891623,
+      "name": 2327236,
+      "pts": 748,
+      "villages": 21
+    },
+    {
+      "rank": 5861859,
+      "name": 9541583,
+      "pts": 921,
+      "villages": 21
+    },
+    {
+      "rank": 5858468,
+      "name": 1575996358,
+      "pts": 739,
+      "villages": 54
+    },
+    {
+      "rank": 5699853,
+      "name": 1577452009,
+      "pts": 558,
+      "villages": 21
+    },
+    {
+      "rank": 5459810,
+      "name": 1576057874,
+      "pts": 572,
+      "villages": 18
+    },
+    {
+      "rank": 5387042,
+      "name": 1577321222,
+      "pts": 518,
+      "villages": 18
+    },
+    {
+      "rank": 5084110,
+      "name": 1807708,
+      "pts": 524,
+      "villages": 18
+    },
+    {
+      "rank": 4765056,
+      "name": 1576163673,
+      "pts": 763,
+      "villages": 18
+    },
+    {
+      "rank": 4742675,
+      "name": 1576506923,
+      "pts": 472,
+      "villages": 21
+    },
+    {
+      "rank": 4539696,
+      "name": 1577150723,
+      "pts": 470,
+      "villages": 21
+    },
+    {
+      "rank": 4521633,
+      "name": 1577216559,
+      "pts": 469,
+      "villages": 18
+    },
+    {
+      "rank": 4353896,
+      "name": 1577286275,
+      "pts": 505,
+      "villages": 28
+    },
+    {
+      "rank": 4201322,
+      "name": 1577077942,
+      "pts": 420,
+      "villages": 54
+    },
+    {
+      "rank": 4105814,
+      "name": 1577269554,
+      "pts": 494,
+      "villages": 21
+    },
+    {
+      "rank": 4101967,
+      "name": 1576005182,
+      "pts": 517,
+      "villages": 21
+    },
+    {
+      "rank": 4000686,
+      "name": 1577432124,
+      "pts": 413,
+      "villages": 18
+    },
+    {
+      "rank": 3848904,
+      "name": 1577399767,
+      "pts": 375,
+      "villages": 54
+    },
+    {
+      "rank": 2825927,
+      "name": 1577108278,
+      "pts": 389,
+      "villages": 21
+    },
+    {
+      "rank": 2814042,
+      "name": 1577064397,
+      "pts": 318,
+      "villages": 18
+    },
+    {
+      "rank": 2654405,
+      "name": 3016955,
+      "pts": 308,
+      "villages": 18
+    },
+    {
+      "rank": 2584094,
+      "name": 1577204507,
+      "pts": 327,
+      "villages": 191
+    },
+    {
+      "rank": 2468779,
+      "name": 1577441533,
+      "pts": 242,
+      "villages": 21
+    },
+    {
+      "rank": 2423943,
+      "name": 257785,
+      "pts": 238,
+      "villages": 597
+    },
+    {
+      "rank": 2241845,
+      "name": 1577384888,
+      "pts": 232,
+      "villages": 32
+    },
+    {
+      "rank": 2133610,
+      "name": 1577183691,
+      "pts": 210,
+      "villages": 18
+    },
+    {
+      "rank": 2071154,
+      "name": 1576651635,
+      "pts": 220,
+      "villages": 77
+    },
+    {
+      "rank": 2068778,
+      "name": 60416,
+      "pts": 217,
+      "villages": 32
+    },
+    {
+      "rank": 2003647,
+      "name": 8370596,
+      "pts": 494,
+      "villages": 41
+    },
+    {
+      "rank": 1847026,
+      "name": 1577076020,
+      "pts": 187,
+      "villages": 27
+    },
+    {
+      "rank": 1824322,
+      "name": 8287331,
+      "pts": 360,
+      "villages": 44
+    },
+    {
+      "rank": 1815784,
+      "name": 1577157759,
+      "pts": 172,
+      "villages": 41
+    }
+  ],
+  "tribes": [
+    {
+      "rank": 122310267,
+      "name": 21,
+      "tag": "High und Hungrig",
+      "pts": 22,
+      "villages": 122310267
+    },
+    {
+      "rank": 115024206,
+      "name": 18,
+      "tag": "Noot Troll Edition",
+      "pts": 21,
+      "villages": 115024206
+    },
+    {
+      "rank": 49502923,
+      "name": 54,
+      "tag": "Schafmelker",
+      "pts": 13,
+      "villages": 49502923
+    },
+    {
+      "rank": 8620775,
+      "name": 41,
+      "tag": "Casual All-Stars",
+      "pts": 10,
+      "villages": 8620775
+    },
+    {
+      "rank": 18013592,
+      "name": 191,
+      "tag": "Panther",
+      "pts": 23,
+      "villages": 18013592
+    },
+    {
+      "rank": 11847709,
+      "name": 44,
+      "tag": "GeldspieltkeineRolex",
+      "pts": 19,
+      "villages": 11847709
+    },
+    {
+      "rank": 17674697,
+      "name": 32,
+      "tag": "DieUnendlicheGeschichteDerGilde",
+      "pts": 25,
+      "villages": 17674697
+    },
+    {
+      "rank": 13062425,
+      "name": 77,
+      "tag": "Bockwurstbowle",
+      "pts": 21,
+      "villages": 13062425
+    },
+    {
+      "rank": 11037075,
+      "name": 15,
+      "tag": "WIDERSTAND",
+      "pts": 16,
+      "villages": 11037075
+    },
+    {
+      "rank": 6721564,
+      "name": 155,
+      "tag": "GeldspieltkeineRolex.",
+      "pts": 18,
+      "villages": 6721564
+    },
+    {
+      "rank": 4049777,
+      "name": 122,
+      "tag": "Murmel",
+      "pts": 18,
+      "villages": 4049777
+    },
+    {
+      "rank": 8393784,
+      "name": 140,
+      "tag": "-The Cool Bean-",
+      "pts": 14,
+      "villages": 8393784
+    },
+    {
+      "rank": 6744840,
+      "name": 439,
+      "tag": "Sauhaufen",
+      "pts": 21,
+      "villages": 6744840
+    },
+    {
+      "rank": 6142119,
+      "name": 131,
+      "tag": "GildAlon",
+      "pts": 19,
+      "villages": 6142119
+    },
+    {
+      "rank": 5448296,
+      "name": 28,
+      "tag": "Whisky",
+      "pts": 5,
+      "villages": 5448296
+    },
+    {
+      "rank": 6103299,
+      "name": 27,
+      "tag": "DuckTales",
+      "pts": 19,
+      "villages": 6103299
+    },
+    {
+      "rank": 4369999,
+      "name": 493,
+      "tag": "Kampfeinheit Eichhörnchen",
+      "pts": 16,
+      "villages": 4369999
+    },
+    {
+      "rank": 2303980,
+      "name": 35,
+      "tag": "KnockOut",
+      "pts": 10,
+      "villages": 2303980
+    },
+    {
+      "rank": 2482315,
+      "name": 597,
+      "tag": "Cologne",
+      "pts": 2,
+      "villages": 2482315
+    },
+    {
+      "rank": 2254701,
+      "name": 193,
+      "tag": "Turma Invicta",
+      "pts": 17,
+      "villages": 2254701
+    },
+    {
+      "rank": 1934092,
+      "name": 443,
+      "tag": "DieLetzteBastion",
+      "pts": 23,
+      "villages": 1934092
+    },
+    {
+      "rank": 1698727,
+      "name": 65,
+      "tag": "Die Schwarze Garde",
+      "pts": 18,
+      "villages": 1698727
+    },
+    {
+      "rank": 1498225,
+      "name": 106,
+      "tag": "TeamworkPlus",
+      "pts": 22,
+      "villages": 1498225
+    },
+    {
+      "rank": 1289485,
+      "name": 434,
+      "tag": "Riders in the Sky",
+      "pts": 12,
+      "villages": 1289485
+    },
+    {
+      "rank": 1207214,
+      "name": 379,
+      "tag": "GERECHTIGKEIT",
+      "pts": 25,
+      "villages": 1207214
+    },
+    {
+      "rank": 956017,
+      "name": 25,
+      "tag": "Freunde",
+      "pts": 17,
+      "villages": 956017
+    },
+    {
+      "rank": 958374,
+      "name": 189,
+      "tag": "Stern des Südens",
+      "pts": 11,
+      "villages": 958374
+    },
+    {
+      "rank": 934135,
+      "name": 109,
+      "tag": "Flaggentauschclub",
+      "pts": 18,
+      "villages": 934135
+    },
+    {
+      "rank": 716246,
+      "name": 112,
+      "tag": "Kreuzritter",
+      "pts": 15,
+      "villages": 716246
+    },
+    {
+      "rank": 794709,
+      "name": 47,
+      "tag": "BIENEN",
+      "pts": 13,
+      "villages": 794709
+    },
+    {
+      "rank": 688740,
+      "name": 455,
+      "tag": "Bier Partei!",
+      "pts": 13,
+      "villages": 688740
+    },
+    {
+      "rank": 632479,
+      "name": 312,
+      "tag": "Liebe Leute Leben",
+      "pts": 16,
+      "villages": 632479
+    },
+    {
+      "rank": 581434,
+      "name": 492,
+      "tag": "CasualDope",
+      "pts": 6,
+      "villages": 581434
+    },
+    {
+      "rank": 462294,
+      "name": 416,
+      "tag": "Phönix",
+      "pts": 13,
+      "villages": 462294
+    },
+    {
+      "rank": 492357,
+      "name": 442,
+      "tag": "Sparta",
+      "pts": 16,
+      "villages": 492357
+    },
+    {
+      "rank": 452876,
+      "name": 393,
+      "tag": "ANTIFA",
+      "pts": 5,
+      "villages": 452876
+    },
+    {
+      "rank": 444020,
+      "name": 250,
+      "tag": "Nadeln des Sturms",
+      "pts": 6,
+      "villages": 444020
+    },
+    {
+      "rank": 392903,
+      "name": 582,
+      "tag": "julius",
+      "pts": 14,
+      "villages": 392903
+    },
+    {
+      "rank": 426414,
+      "name": 184,
+      "tag": "Land und Leute",
+      "pts": 6,
+      "villages": 426414
+    },
+    {
+      "rank": 318385,
+      "name": 329,
+      "tag": "Glumanda will ran da!",
+      "pts": 3,
+      "villages": 318385
+    },
+    {
+      "rank": 370032,
+      "name": 175,
+      "tag": "Kings of GerMMAny",
+      "pts": 13,
+      "villages": 370032
+    },
+    {
+      "rank": 320644,
+      "name": 24,
+      "tag": "KÖNIGS KLASSE",
+      "pts": 9,
+      "villages": 320644
+    },
+    {
+      "rank": 50666,
+      "name": 382,
+      "tag": "schowiedaklein",
+      "pts": 2,
+      "villages": 50666
+    },
+    {
+      "rank": 302526,
+      "name": 6,
+      "tag": "Non-Player Character",
+      "pts": 7,
+      "villages": 302526
+    },
+    {
+      "rank": 303932,
+      "name": 5,
+      "tag": "HUMMELN",
+      "pts": 7,
+      "villages": 303932
+    },
+    {
+      "rank": 311900,
+      "name": 468,
+      "tag": "Bier ist geil 4.0",
+      "pts": 3,
+      "villages": 311900
+    },
+    {
+      "rank": 292422,
+      "name": 84,
+      "tag": "StayAtHome",
+      "pts": 5,
+      "villages": 292422
+    },
+    {
+      "rank": 259711,
+      "name": 355,
+      "tag": "ALLES WIRD GUT",
+      "pts": 7,
+      "villages": 259711
+    },
+    {
+      "rank": 203417,
+      "name": 547,
+      "tag": "keiner",
+      "pts": 2,
+      "villages": 203417
+    },
+    {
+      "rank": 276781,
+      "name": 275,
+      "tag": "SpassAmSpiel",
+      "pts": 10,
+      "villages": 276781
+    }
+  ]
+}

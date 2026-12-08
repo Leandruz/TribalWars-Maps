@@ -1,0 +1,62 @@
+{
+  "players": [
+    {
+      "rank": 3311,
+      "name": 10034344,
+      "pts": 1,
+      "villages": 0
+    },
+    {
+      "rank": 2613,
+      "name": 10884885,
+      "pts": 1,
+      "villages": 1
+    },
+    {
+      "rank": 2360,
+      "name": 8350817,
+      "pts": 1,
+      "villages": 0
+    },
+    {
+      "rank": 1720,
+      "name": 10284554,
+      "pts": 1,
+      "villages": 0
+    },
+    {
+      "rank": 951,
+      "name": 849356127,
+      "pts": 1,
+      "villages": 0
+    },
+    {
+      "rank": 750,
+      "name": 849402479,
+      "pts": 1,
+      "villages": 2
+    },
+    {
+      "rank": 535,
+      "name": 11479484,
+      "pts": 1,
+      "villages": 1
+    }
+  ],
+  "tribes": [
+    {
+      "rank": 3110,
+      "name": 1,
+      "tag": "Farming your Barbs",
+      "pts": 2,
+      "villages": 3110
+    },
+    {
+      "rank": 742,
+      "name": 2,
+      "tag": "ABCD",
+      "pts": 1,
+      "villages": 742
+    }
+  ]
+}

@@ -1,0 +1,656 @@
+{
+  "players": [
+    {
+      "rank": 4438072,
+      "name": 1577431585,
+      "pts": 368,
+      "villages": 714
+    },
+    {
+      "rank": 4054826,
+      "name": 1577376383,
+      "pts": 363,
+      "villages": 315
+    },
+    {
+      "rank": 3854936,
+      "name": 1577294135,
+      "pts": 354,
+      "villages": 714
+    },
+    {
+      "rank": 3506356,
+      "name": 1577529350,
+      "pts": 342,
+      "villages": 258
+    },
+    {
+      "rank": 3376841,
+      "name": 1577422303,
+      "pts": 292,
+      "villages": 714
+    },
+    {
+      "rank": 3321258,
+      "name": 1577443830,
+      "pts": 354,
+      "villages": 714
+    },
+    {
+      "rank": 3161113,
+      "name": 1577457934,
+      "pts": 320,
+      "villages": 714
+    },
+    {
+      "rank": 3037407,
+      "name": 1577511401,
+      "pts": 322,
+      "villages": 714
+    },
+    {
+      "rank": 3015582,
+      "name": 1577249166,
+      "pts": 282,
+      "villages": 714
+    },
+    {
+      "rank": 2906172,
+      "name": 8850996,
+      "pts": 286,
+      "villages": 714
+    },
+    {
+      "rank": 2733119,
+      "name": 1577430163,
+      "pts": 282,
+      "villages": 0
+    },
+    {
+      "rank": 2611050,
+      "name": 1577139362,
+      "pts": 269,
+      "villages": 714
+    },
+    {
+      "rank": 2600167,
+      "name": 9767168,
+      "pts": 216,
+      "villages": 213
+    },
+    {
+      "rank": 2505262,
+      "name": 8213975,
+      "pts": 256,
+      "villages": 712
+    },
+    {
+      "rank": 2486309,
+      "name": 1577271571,
+      "pts": 237,
+      "villages": 714
+    },
+    {
+      "rank": 2455246,
+      "name": 1576629728,
+      "pts": 249,
+      "villages": 714
+    },
+    {
+      "rank": 2447281,
+      "name": 7674115,
+      "pts": 246,
+      "villages": 714
+    },
+    {
+      "rank": 2399274,
+      "name": 1577312326,
+      "pts": 243,
+      "villages": 714
+    },
+    {
+      "rank": 2381581,
+      "name": 1576212530,
+      "pts": 238,
+      "villages": 714
+    },
+    {
+      "rank": 2373185,
+      "name": 1577531224,
+      "pts": 234,
+      "villages": 213
+    },
+    {
+      "rank": 2236592,
+      "name": 1577535333,
+      "pts": 233,
+      "villages": 714
+    },
+    {
+      "rank": 2122029,
+      "name": 1576173395,
+      "pts": 220,
+      "villages": 317
+    },
+    {
+      "rank": 1954060,
+      "name": 1577443553,
+      "pts": 194,
+      "villages": 258
+    },
+    {
+      "rank": 1945786,
+      "name": 9239802,
+      "pts": 198,
+      "villages": 712
+    },
+    {
+      "rank": 1900516,
+      "name": 1577448714,
+      "pts": 197,
+      "villages": 258
+    },
+    {
+      "rank": 1799549,
+      "name": 1577514249,
+      "pts": 210,
+      "villages": 714
+    },
+    {
+      "rank": 1761698,
+      "name": 1577376256,
+      "pts": 186,
+      "villages": 714
+    },
+    {
+      "rank": 1752850,
+      "name": 1577189027,
+      "pts": 157,
+      "villages": 258
+    },
+    {
+      "rank": 1713143,
+      "name": 1577395197,
+      "pts": 179,
+      "villages": 327
+    },
+    {
+      "rank": 1688680,
+      "name": 1577150104,
+      "pts": 174,
+      "villages": 714
+    },
+    {
+      "rank": 1643504,
+      "name": 1576968985,
+      "pts": 170,
+      "villages": 714
+    },
+    {
+      "rank": 1431190,
+      "name": 1577420340,
+      "pts": 148,
+      "villages": 213
+    },
+    {
+      "rank": 1406397,
+      "name": 1230608,
+      "pts": 155,
+      "villages": 197
+    },
+    {
+      "rank": 1379091,
+      "name": 1577386791,
+      "pts": 144,
+      "villages": 714
+    },
+    {
+      "rank": 1378171,
+      "name": 1577343731,
+      "pts": 146,
+      "villages": 213
+    },
+    {
+      "rank": 1377284,
+      "name": 9411745,
+      "pts": 146,
+      "villages": 213
+    },
+    {
+      "rank": 1340433,
+      "name": 1577314538,
+      "pts": 141,
+      "villages": 258
+    },
+    {
+      "rank": 1323648,
+      "name": 1577248876,
+      "pts": 147,
+      "villages": 714
+    },
+    {
+      "rank": 1213103,
+      "name": 8112171,
+      "pts": 120,
+      "villages": 197
+    },
+    {
+      "rank": 1153001,
+      "name": 1577504680,
+      "pts": 119,
+      "villages": 712
+    },
+    {
+      "rank": 1135995,
+      "name": 1576881667,
+      "pts": 112,
+      "villages": 213
+    },
+    {
+      "rank": 1117765,
+      "name": 1102804,
+      "pts": 120,
+      "villages": 213
+    },
+    {
+      "rank": 1113001,
+      "name": 1577312768,
+      "pts": 113,
+      "villages": 258
+    },
+    {
+      "rank": 1096151,
+      "name": 1577272692,
+      "pts": 129,
+      "villages": 714
+    },
+    {
+      "rank": 1080095,
+      "name": 1577458021,
+      "pts": 121,
+      "villages": 213
+    },
+    {
+      "rank": 1062145,
+      "name": 10172436,
+      "pts": 106,
+      "villages": 57
+    },
+    {
+      "rank": 1037407,
+      "name": 1576852587,
+      "pts": 116,
+      "villages": 213
+    },
+    {
+      "rank": 1021138,
+      "name": 1577462011,
+      "pts": 100,
+      "villages": 258
+    },
+    {
+      "rank": 1016848,
+      "name": 1577271722,
+      "pts": 119,
+      "villages": 213
+    },
+    {
+      "rank": 1012950,
+      "name": 7846445,
+      "pts": 108,
+      "villages": 258
+    }
+  ],
+  "tribes": [
+    {
+      "rank": 56262836,
+      "name": 714,
+      "tag": "Name noch offen",
+      "pts": 24,
+      "villages": 56262836
+    },
+    {
+      "rank": 21700587,
+      "name": 213,
+      "tag": "Axt zum Gruße",
+      "pts": 22,
+      "villages": 21700587
+    },
+    {
+      "rank": 17211246,
+      "name": 258,
+      "tag": "Zirkus der Unschuldigen",
+      "pts": 12,
+      "villages": 17211246
+    },
+    {
+      "rank": 10948009,
+      "name": 317,
+      "tag": "The Berserker V2",
+      "pts": 16,
+      "villages": 10948009
+    },
+    {
+      "rank": 5979888,
+      "name": 57,
+      "tag": "Bruderschaft ohne Timing",
+      "pts": 18,
+      "villages": 5979888
+    },
+    {
+      "rank": 6768112,
+      "name": 197,
+      "tag": "Das Puppenhaus",
+      "pts": 9,
+      "villages": 6768112
+    },
+    {
+      "rank": 5604049,
+      "name": 712,
+      "tag": "Def Gang",
+      "pts": 3,
+      "villages": 5604049
+    },
+    {
+      "rank": 4069672,
+      "name": 692,
+      "tag": "Randstark",
+      "pts": 20,
+      "villages": 4069672
+    },
+    {
+      "rank": 4138081,
+      "name": 315,
+      "tag": "Unbehandelte Bioblumenwiese",
+      "pts": 2,
+      "villages": 4138081
+    },
+    {
+      "rank": 3362079,
+      "name": 298,
+      "tag": "Du bist gut genug!",
+      "pts": 24,
+      "villages": 3362079
+    },
+    {
+      "rank": 2668278,
+      "name": 497,
+      "tag": "Die Apokalyptischen Reiter",
+      "pts": 9,
+      "villages": 2668278
+    },
+    {
+      "rank": 3090633,
+      "name": 296,
+      "tag": "Ägypten",
+      "pts": 22,
+      "villages": 3090633
+    },
+    {
+      "rank": 3007076,
+      "name": 327,
+      "tag": "Arbeitslose Sommerklicker",
+      "pts": 7,
+      "villages": 3007076
+    },
+    {
+      "rank": 2612059,
+      "name": 417,
+      "tag": "Brothers Of Destruction",
+      "pts": 25,
+      "villages": 2612059
+    },
+    {
+      "rank": 1948672,
+      "name": 515,
+      "tag": "Südkurve",
+      "pts": 19,
+      "villages": 1948672
+    },
+    {
+      "rank": 2329668,
+      "name": 309,
+      "tag": "LateGame",
+      "pts": 9,
+      "villages": 2329668
+    },
+    {
+      "rank": 1914284,
+      "name": 295,
+      "tag": "Aggressivität",
+      "pts": 21,
+      "villages": 1914284
+    },
+    {
+      "rank": 2008884,
+      "name": 274,
+      "tag": "DLRG Spezialeinheit",
+      "pts": 24,
+      "villages": 2008884
+    },
+    {
+      "rank": 813538,
+      "name": 383,
+      "tag": "Brot und Brötchen",
+      "pts": 11,
+      "villages": 813538
+    },
+    {
+      "rank": 1532112,
+      "name": 322,
+      "tag": "Die Könige vom KR",
+      "pts": 4,
+      "villages": 1532112
+    },
+    {
+      "rank": 1165596,
+      "name": 561,
+      "tag": "PAPA",
+      "pts": 25,
+      "villages": 1165596
+    },
+    {
+      "rank": 619622,
+      "name": 697,
+      "tag": "Hlunken Bande",
+      "pts": 7,
+      "villages": 619622
+    },
+    {
+      "rank": 505388,
+      "name": 648,
+      "tag": "RIP FCK",
+      "pts": 5,
+      "villages": 505388
+    },
+    {
+      "rank": 756864,
+      "name": 551,
+      "tag": "AFFEN",
+      "pts": 23,
+      "villages": 756864
+    },
+    {
+      "rank": 548037,
+      "name": 629,
+      "tag": "Wir lieben Zwiebeln",
+      "pts": 24,
+      "villages": 548037
+    },
+    {
+      "rank": 742163,
+      "name": 293,
+      "tag": "Drachenabwehrkommando",
+      "pts": 16,
+      "villages": 742163
+    },
+    {
+      "rank": 163414,
+      "name": 24,
+      "tag": "Die Unbeugsamen",
+      "pts": 9,
+      "villages": 163414
+    },
+    {
+      "rank": 363720,
+      "name": 440,
+      "tag": "Kartenrandkrieger",
+      "pts": 3,
+      "villages": 363720
+    },
+    {
+      "rank": 100745,
+      "name": 523,
+      "tag": "Sparta",
+      "pts": 12,
+      "villages": 100745
+    },
+    {
+      "rank": 102371,
+      "name": 474,
+      "tag": "Sekt",
+      "pts": 7,
+      "villages": 102371
+    },
+    {
+      "rank": 202256,
+      "name": 150,
+      "tag": "Readel Madrid",
+      "pts": 5,
+      "villages": 202256
+    },
+    {
+      "rank": 87846,
+      "name": 73,
+      "tag": "Ritter der Tafelrunde",
+      "pts": 10,
+      "villages": 87846
+    },
+    {
+      "rank": 168866,
+      "name": 33,
+      "tag": "Die letzte Gehirnzelle",
+      "pts": 1,
+      "villages": 168866
+    },
+    {
+      "rank": 56370,
+      "name": 157,
+      "tag": "Kartenrand oder so",
+      "pts": 1,
+      "villages": 56370
+    },
+    {
+      "rank": 152561,
+      "name": 689,
+      "tag": "Träumer",
+      "pts": 1,
+      "villages": 152561
+    },
+    {
+      "rank": 65838,
+      "name": 8,
+      "tag": "Casi und Killbraten",
+      "pts": 1,
+      "villages": 65838
+    },
+    {
+      "rank": 46940,
+      "name": 678,
+      "tag": "Originale Nichtskönner",
+      "pts": 3,
+      "villages": 46940
+    },
+    {
+      "rank": 110050,
+      "name": 108,
+      "tag": "Lichtwächter",
+      "pts": 5,
+      "villages": 110050
+    },
+    {
+      "rank": 194182,
+      "name": 196,
+      "tag": "Puppen im Lategame",
+      "pts": 4,
+      "villages": 194182
+    },
+    {
+      "rank": 106302,
+      "name": 668,
+      "tag": "Besser spät als nie",
+      "pts": 12,
+      "villages": 106302
+    },
+    {
+      "rank": 168807,
+      "name": 328,
+      "tag": "Ballermann",
+      "pts": 14,
+      "villages": 168807
+    },
+    {
+      "rank": 144537,
+      "name": 330,
+      "tag": "Pizzaparty",
+      "pts": 2,
+      "villages": 144537
+    },
+    {
+      "rank": 69954,
+      "name": 700,
+      "tag": "Treffpunkt",
+      "pts": 3,
+      "villages": 69954
+    },
+    {
+      "rank": 81428,
+      "name": 631,
+      "tag": "HANSA",
+      "pts": 1,
+      "villages": 81428
+    },
+    {
+      "rank": 46272,
+      "name": 472,
+      "tag": "Senat",
+      "pts": 13,
+      "villages": 46272
+    },
+    {
+      "rank": 43703,
+      "name": 14,
+      "tag": "Re-Unit",
+      "pts": 3,
+      "villages": 43703
+    },
+    {
+      "rank": 75870,
+      "name": 691,
+      "tag": "Thuringi",
+      "pts": 1,
+      "villages": 75870
+    },
+    {
+      "rank": 37431,
+      "name": 597,
+      "tag": "Heartbreak Ridge",
+      "pts": 2,
+      "villages": 37431
+    },
+    {
+      "rank": 58483,
+      "name": 407,
+      "tag": "Natürliche Auslese",
+      "pts": 1,
+      "villages": 58483
+    },
+    {
+      "rank": 65909,
+      "name": 248,
+      "tag": "Spirit On The Water",
+      "pts": 1,
+      "villages": 65909
+    }
+  ]
+}
