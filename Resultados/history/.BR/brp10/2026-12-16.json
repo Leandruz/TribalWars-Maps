@@ -1,91 +1,91 @@
 {
   "players": [
     {
-      "rank": 20491710,
+      "rank": 20508781,
       "name": 919507006,
-      "pts": 1821,
+      "pts": 1823,
       "villages": 1
     },
     {
-      "rank": 18484945,
+      "rank": 18529711,
       "name": 6701185,
-      "pts": 1584,
+      "pts": 1586,
       "villages": 1
     },
     {
-      "rank": 15988678,
+      "rank": 15999654,
       "name": 919556949,
       "pts": 1335,
       "villages": 1
     },
     {
-      "rank": 15854115,
+      "rank": 15867168,
       "name": 919495571,
       "pts": 1415,
       "villages": 1
     },
     {
-      "rank": 12933335,
+      "rank": 12991875,
       "name": 919924800,
-      "pts": 1265,
+      "pts": 1273,
       "villages": 1
     },
     {
-      "rank": 12762557,
+      "rank": 12781081,
+      "name": 919301819,
+      "pts": 1179,
+      "villages": 1
+    },
+    {
+      "rank": 12772086,
       "name": 8052104,
       "pts": 1070,
       "villages": 1
     },
     {
-      "rank": 12743120,
-      "name": 919301819,
-      "pts": 1176,
-      "villages": 1
-    },
-    {
-      "rank": 11677481,
+      "rank": 11679889,
       "name": 1922760,
       "pts": 1048,
       "villages": 1
     },
     {
-      "rank": 11384674,
+      "rank": 11396515,
       "name": 1368669,
-      "pts": 1075,
+      "pts": 1077,
       "villages": 1
     },
     {
-      "rank": 11079427,
+      "rank": 11186631,
       "name": 7956421,
-      "pts": 974,
+      "pts": 1003,
       "villages": 1
     },
     {
-      "rank": 11056685,
+      "rank": 11087392,
       "name": 919361817,
       "pts": 1075,
       "villages": 1
     },
     {
-      "rank": 10997927,
+      "rank": 11059217,
       "name": 7489911,
-      "pts": 938,
+      "pts": 944,
       "villages": 10
     },
     {
-      "rank": 10975344,
+      "rank": 11024029,
       "name": 5295749,
-      "pts": 1133,
+      "pts": 1132,
       "villages": 1
     },
     {
-      "rank": 9485797,
+      "rank": 9483781,
       "name": 134698,
       "pts": 920,
       "villages": 1
     },
     {
-      "rank": 9271763,
+      "rank": 9271900,
       "name": 919449188,
       "pts": 794,
       "villages": 10
@@ -97,19 +97,19 @@
       "villages": 1
     },
     {
-      "rank": 8976804,
+      "rank": 8988243,
       "name": 1127691,
       "pts": 963,
       "villages": 1
     },
     {
-      "rank": 8498362,
+      "rank": 8498424,
       "name": 918708964,
       "pts": 776,
       "villages": 1
     },
     {
-      "rank": 8459503,
+      "rank": 8459753,
       "name": 7099525,
       "pts": 819,
       "villages": 1
@@ -121,10 +121,16 @@
       "villages": 1
     },
     {
-      "rank": 8270927,
+      "rank": 8270837,
       "name": 6914999,
       "pts": 780,
       "villages": 10
+    },
+    {
+      "rank": 8225659,
+      "name": 919270676,
+      "pts": 722,
+      "villages": 1
     },
     {
       "rank": 8225315,
@@ -133,37 +139,31 @@
       "villages": 10
     },
     {
-      "rank": 8209120,
-      "name": 919270676,
-      "pts": 722,
-      "villages": 1
-    },
-    {
-      "rank": 8151534,
+      "rank": 8176170,
       "name": 365170,
-      "pts": 781,
+      "pts": 783,
       "villages": 1
     },
     {
-      "rank": 7983380,
+      "rank": 7983383,
       "name": 919770383,
       "pts": 753,
       "villages": 1
     },
     {
-      "rank": 7807056,
+      "rank": 7811143,
       "name": 5338283,
       "pts": 784,
       "villages": 10
     },
     {
-      "rank": 7480527,
+      "rank": 7483193,
       "name": 918923392,
       "pts": 737,
       "villages": 1
     },
     {
-      "rank": 7460119,
+      "rank": 7463136,
       "name": 919495659,
       "pts": 615,
       "villages": 1
@@ -175,13 +175,13 @@
       "villages": 1
     },
     {
-      "rank": 6943954,
+      "rank": 6946024,
       "name": 745517,
       "pts": 588,
       "villages": 1
     },
     {
-      "rank": 6677761,
+      "rank": 6679674,
       "name": 919737149,
       "pts": 683,
       "villages": 10
@@ -211,39 +211,45 @@
       "villages": 1
     },
     {
-      "rank": 6156982,
+      "rank": 6158182,
       "name": 8111208,
       "pts": 640,
       "villages": 10
     },
     {
-      "rank": 6072211,
+      "rank": 6135856,
       "name": 7928191,
-      "pts": 584,
+      "pts": 587,
       "villages": 1
     },
     {
-      "rank": 6053813,
+      "rank": 6053671,
       "name": 919590570,
       "pts": 618,
       "villages": 10
     },
     {
-      "rank": 5883079,
+      "rank": 5900702,
+      "name": 739140,
+      "pts": 586,
+      "villages": 10
+    },
+    {
+      "rank": 5884263,
       "name": 919311036,
       "pts": 588,
       "villages": 1
     },
     {
-      "rank": 5879808,
-      "name": 739140,
-      "pts": 584,
-      "villages": 10
-    },
-    {
       "rank": 5822655,
       "name": 919153242,
       "pts": 573,
+      "villages": 1
+    },
+    {
+      "rank": 5775207,
+      "name": 2310646,
+      "pts": 584,
       "villages": 1
     },
     {
@@ -253,13 +259,13 @@
       "villages": 1
     },
     {
-      "rank": 5736554,
+      "rank": 5741986,
       "name": 919471237,
-      "pts": 548,
+      "pts": 549,
       "villages": 10
     },
     {
-      "rank": 5723837,
+      "rank": 5723209,
       "name": 6384174,
       "pts": 543,
       "villages": 57
@@ -271,21 +277,15 @@
       "villages": 1
     },
     {
-      "rank": 5721813,
-      "name": 2310646,
-      "pts": 579,
-      "villages": 1
-    },
-    {
-      "rank": 5310831,
+      "rank": 5351556,
       "name": 1380557,
-      "pts": 527,
+      "pts": 533,
       "villages": 10
     },
     {
-      "rank": 5218788,
+      "rank": 5230856,
       "name": 919838144,
-      "pts": 501,
+      "pts": 502,
       "villages": 13
     },
     {
@@ -295,7 +295,7 @@
       "villages": 1
     },
     {
-      "rank": 5190544,
+      "rank": 5191657,
       "name": 6389864,
       "pts": 560,
       "villages": 57
@@ -303,158 +303,158 @@
   ],
   "tribes": [
     {
-      "rank": 348914774,
+      "rank": 349586560,
       "name": 1,
       "tag": "KILL",
       "pts": 39,
-      "villages": 348914774
+      "villages": 349586560
     },
     {
-      "rank": 183921317,
+      "rank": 184081347,
       "name": 10,
       "tag": "KILL 2",
       "pts": 38,
-      "villages": 183921317
+      "villages": 184081347
     },
     {
-      "rank": 92222615,
+      "rank": 92340844,
       "name": 179,
       "tag": "Templários Ordem dos Pobres",
       "pts": 40,
-      "villages": 92222615
+      "villages": 92340844
     },
     {
-      "rank": 89434728,
+      "rank": 89621013,
       "name": 13,
       "tag": "The Phoenix",
       "pts": 39,
-      "villages": 89434728
+      "villages": 89621013
     },
     {
-      "rank": 45693842,
+      "rank": 45724360,
       "name": 280,
       "tag": "Novos Soldados de Cristo - Graal",
       "pts": 40,
-      "villages": 45693842
+      "villages": 45724360
     },
     {
-      "rank": 38283222,
+      "rank": 38296059,
       "name": 57,
       "tag": "KILL 3",
       "pts": 21,
-      "villages": 38283222
+      "villages": 38296059
     },
     {
-      "rank": 17410569,
+      "rank": 17434241,
       "name": 338,
       "tag": "Novos Soldados Cristãos",
       "pts": 35,
-      "villages": 17410569
+      "villages": 17434241
     },
     {
-      "rank": 12294575,
+      "rank": 12197188,
       "name": 76,
       "tag": "The Phoenix,",
       "pts": 19,
-      "villages": 12294575
+      "villages": 12197188
     },
     {
-      "rank": 10058061,
+      "rank": 10526217,
       "name": 88,
       "tag": "KILLING ALL MY ENEMIES",
       "pts": 16,
-      "villages": 10058061
+      "villages": 10526217
     },
     {
-      "rank": 11494830,
+      "rank": 11527930,
       "name": 235,
       "tag": "PIRATAS",
       "pts": 10,
-      "villages": 11494830
+      "villages": 11527930
     },
     {
-      "rank": 8154953,
+      "rank": 8216159,
       "name": 68,
       "tag": "O Mandaloriano",
       "pts": 15,
-      "villages": 8154953
+      "villages": 8216159
     },
     {
-      "rank": 3886583,
+      "rank": 3897283,
       "name": 350,
       "tag": "Tribal Wars Legend",
       "pts": 13,
-      "villages": 3886583
+      "villages": 3897283
     },
     {
-      "rank": 3169003,
+      "rank": 3217779,
       "name": 233,
       "tag": "NON DVCOR DUCO",
       "pts": 7,
-      "villages": 3169003
+      "villages": 3217779
     },
     {
-      "rank": 3440521,
+      "rank": 3439819,
       "name": 301,
       "tag": "Alegria",
       "pts": 2,
-      "villages": 3440521
+      "villages": 3439819
     },
     {
-      "rank": 4068014,
+      "rank": 4073054,
       "name": 176,
       "tag": "Sobrevidentes",
       "pts": 2,
-      "villages": 4068014
+      "villages": 4073054
     },
     {
-      "rank": 3905997,
+      "rank": 3912853,
       "name": 282,
       "tag": "modo MOITA on",
       "pts": 4,
-      "villages": 3905997
+      "villages": 3912853
     },
     {
-      "rank": 2949288,
+      "rank": 2961310,
       "name": 155,
       "tag": "Dragon Slayer",
       "pts": 4,
-      "villages": 2949288
+      "villages": 2961310
     },
     {
-      "rank": 2735977,
+      "rank": 2726639,
       "name": 210,
       "tag": "LA VIDA",
       "pts": 1,
-      "villages": 2735977
+      "villages": 2726639
     },
     {
-      "rank": 2923117,
+      "rank": 2927942,
       "name": 356,
       "tag": "Jogo do bicho",
       "pts": 5,
-      "villages": 2923117
+      "villages": 2927942
     },
     {
-      "rank": 2474922,
+      "rank": 2475426,
       "name": 335,
       "tag": "K!ll",
       "pts": 1,
-      "villages": 2474922
+      "villages": 2475426
     },
     {
-      "rank": 1541446,
-      "name": 293,
-      "tag": "Highlander",
-      "pts": 4,
-      "villages": 1541446
-    },
-    {
-      "rank": 1278357,
+      "rank": 1257134,
       "name": 353,
       "tag": "EXCLUIDOS",
       "pts": 1,
-      "villages": 1278357
+      "villages": 1257134
+    },
+    {
+      "rank": 902383,
+      "name": 293,
+      "tag": "Highlander",
+      "pts": 3,
+      "villages": 902383
     },
     {
       "rank": 1038693,
@@ -464,18 +464,18 @@
       "villages": 1038693
     },
     {
-      "rank": 880054,
+      "rank": 883679,
       "name": 103,
       "tag": "Nova Ordem mundial",
       "pts": 1,
-      "villages": 880054
+      "villages": 883679
     },
     {
-      "rank": 809459,
+      "rank": 813553,
       "name": 292,
       "tag": "Névoa",
       "pts": 3,
-      "villages": 809459
+      "villages": 813553
     },
     {
       "rank": 862222,
@@ -485,32 +485,32 @@
       "villages": 862222
     },
     {
-      "rank": 642818,
+      "rank": 649214,
       "name": 320,
       "tag": "COVEIRO",
       "pts": 1,
-      "villages": 642818
+      "villages": 649214
     },
     {
-      "rank": 814263,
+      "rank": 814277,
       "name": 262,
       "tag": "Los manos",
       "pts": 1,
-      "villages": 814263
+      "villages": 814277
     },
     {
-      "rank": 445646,
+      "rank": 447107,
       "name": 220,
       "tag": "Vampiro",
       "pts": 1,
-      "villages": 445646
+      "villages": 447107
     },
     {
-      "rank": 783693,
+      "rank": 794528,
       "name": 341,
       "tag": "Outlander",
       "pts": 1,
-      "villages": 783693
+      "villages": 794528
     },
     {
       "rank": 538020,
@@ -541,11 +541,11 @@
       "villages": 301701
     },
     {
-      "rank": 316368,
+      "rank": 317079,
       "name": 281,
       "tag": "GoodGame",
       "pts": 1,
-      "villages": 316368
+      "villages": 317079
     },
     {
       "rank": 47603,
@@ -555,11 +555,11 @@
       "villages": 47603
     },
     {
-      "rank": 290050,
+      "rank": 290084,
       "name": 50,
       "tag": "Rei Rinaldo",
       "pts": 1,
-      "villages": 290050
+      "villages": 290084
     },
     {
       "rank": 235901,
@@ -569,11 +569,11 @@
       "villages": 235901
     },
     {
-      "rank": 135867,
+      "rank": 136160,
       "name": 63,
       "tag": "FOLHA",
       "pts": 2,
-      "villages": 135867
+      "villages": 136160
     },
     {
       "rank": 133213,
@@ -611,11 +611,11 @@
       "villages": 36337
     },
     {
-      "rank": 34603,
+      "rank": 34930,
       "name": 299,
       "tag": "Pacifista",
       "pts": 1,
-      "villages": 34603
+      "villages": 34930
     },
     {
       "rank": 16685,
