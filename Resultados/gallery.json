@@ -1,5 +1,5 @@
 {
-  "last_update": "29/12/2026 11:57:59",
+  "last_update": "30/12/2026 11:40:24",
   "servers": {
     ".BR": {
       "brs1": {
@@ -1049,6 +1049,61 @@
       }
     },
     ".DS": {
+      "des1": {
+        "name": "DES1",
+        "players": [
+          {
+            "title": "Dominância K",
+            "path": "Resultados/.DS/des1/Players/mapa_top15_dominancia_jogadores_K_des1.png"
+          },
+          {
+            "title": "Ranking Pontos",
+            "path": "Resultados/.DS/des1/Players/mapa_top15_jogadores_des1.png"
+          },
+          {
+            "title": "Ranking ODA",
+            "path": "Resultados/.DS/des1/Players/mapa_top15_oda_jogadores_des1.png"
+          },
+          {
+            "title": "Ranking ODD",
+            "path": "Resultados/.DS/des1/Players/mapa_top15_odd_jogadores_des1.png"
+          },
+          {
+            "title": "Ranking ODS",
+            "path": "Resultados/.DS/des1/Players/mapa_top15_ods_jogadores_des1.png"
+          },
+          {
+            "title": "Média de Noblagens",
+            "path": "Resultados/.DS/des1/Players/mapa_top15_xgoal_jogadores_des1.png"
+          }
+        ],
+        "tribes": [
+          {
+            "title": "Análise Tática (Dinâmica)",
+            "path": "Resultados/.DS/des1/Tribes/mapa_conquest_hotspot_des1.png"
+          },
+          {
+            "title": "Conquistas (24h)",
+            "path": "Resultados/.DS/des1/Tribes/mapa_top15_conquistas_des1.png"
+          },
+          {
+            "title": "Dominância K",
+            "path": "Resultados/.DS/des1/Tribes/mapa_top15_dominancia_K_des1.png"
+          },
+          {
+            "title": "Ranking ODA",
+            "path": "Resultados/.DS/des1/Tribes/mapa_top15_oda_tribos_des1.png"
+          },
+          {
+            "title": "Ranking ODD",
+            "path": "Resultados/.DS/des1/Tribes/mapa_top15_odd_tribos_des1.png"
+          },
+          {
+            "title": "Ranking Pontos",
+            "path": "Resultados/.DS/des1/Tribes/mapa_top15_tribos_des1.png"
+          }
+        ]
+      },
       "dep21": {
         "name": "DEP21",
         "players": [
