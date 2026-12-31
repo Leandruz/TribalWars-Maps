@@ -1,0 +1,656 @@
+{
+  "players": [
+    {
+      "rank": 3770215,
+      "name": 10745710,
+      "pts": 382,
+      "villages": 60
+    },
+    {
+      "rank": 3545483,
+      "name": 849403761,
+      "pts": 350,
+      "villages": 239
+    },
+    {
+      "rank": 3512858,
+      "name": 849363088,
+      "pts": 350,
+      "villages": 197
+    },
+    {
+      "rank": 3401135,
+      "name": 849093083,
+      "pts": 319,
+      "villages": 72
+    },
+    {
+      "rank": 3367297,
+      "name": 849355480,
+      "pts": 327,
+      "villages": 72
+    },
+    {
+      "rank": 3359395,
+      "name": 849411817,
+      "pts": 335,
+      "villages": 85
+    },
+    {
+      "rank": 3348138,
+      "name": 11428108,
+      "pts": 358,
+      "villages": 72
+    },
+    {
+      "rank": 3018464,
+      "name": 849408535,
+      "pts": 310,
+      "villages": 200
+    },
+    {
+      "rank": 2937441,
+      "name": 849359112,
+      "pts": 285,
+      "villages": 200
+    },
+    {
+      "rank": 2882232,
+      "name": 11504945,
+      "pts": 267,
+      "villages": 60
+    },
+    {
+      "rank": 2855412,
+      "name": 11425437,
+      "pts": 282,
+      "villages": 72
+    },
+    {
+      "rank": 2674265,
+      "name": 848989639,
+      "pts": 251,
+      "villages": 85
+    },
+    {
+      "rank": 2603328,
+      "name": 11470473,
+      "pts": 268,
+      "villages": 60
+    },
+    {
+      "rank": 2597431,
+      "name": 849411682,
+      "pts": 259,
+      "villages": 119
+    },
+    {
+      "rank": 2587853,
+      "name": 11381136,
+      "pts": 257,
+      "villages": 200
+    },
+    {
+      "rank": 2556747,
+      "name": 11477539,
+      "pts": 251,
+      "villages": 60
+    },
+    {
+      "rank": 2527717,
+      "name": 10007454,
+      "pts": 219,
+      "villages": 72
+    },
+    {
+      "rank": 2503243,
+      "name": 849097282,
+      "pts": 264,
+      "villages": 85
+    },
+    {
+      "rank": 2473785,
+      "name": 10076371,
+      "pts": 251,
+      "villages": 72
+    },
+    {
+      "rank": 2470805,
+      "name": 849279254,
+      "pts": 245,
+      "villages": 72
+    },
+    {
+      "rank": 2424833,
+      "name": 849410486,
+      "pts": 249,
+      "villages": 91
+    },
+    {
+      "rank": 2410529,
+      "name": 849258211,
+      "pts": 235,
+      "villages": 85
+    },
+    {
+      "rank": 2348234,
+      "name": 2319785,
+      "pts": 259,
+      "villages": 72
+    },
+    {
+      "rank": 2330580,
+      "name": 849263069,
+      "pts": 232,
+      "villages": 60
+    },
+    {
+      "rank": 2319957,
+      "name": 848975395,
+      "pts": 223,
+      "villages": 119
+    },
+    {
+      "rank": 2310733,
+      "name": 9941625,
+      "pts": 264,
+      "villages": 119
+    },
+    {
+      "rank": 2304538,
+      "name": 11588388,
+      "pts": 242,
+      "villages": 60
+    },
+    {
+      "rank": 2289666,
+      "name": 849411783,
+      "pts": 226,
+      "villages": 119
+    },
+    {
+      "rank": 2215398,
+      "name": 849398122,
+      "pts": 242,
+      "villages": 200
+    },
+    {
+      "rank": 2184861,
+      "name": 9111308,
+      "pts": 246,
+      "villages": 91
+    },
+    {
+      "rank": 2159764,
+      "name": 849386277,
+      "pts": 220,
+      "villages": 85
+    },
+    {
+      "rank": 2155151,
+      "name": 11603924,
+      "pts": 210,
+      "villages": 60
+    },
+    {
+      "rank": 2101161,
+      "name": 849411785,
+      "pts": 206,
+      "villages": 197
+    },
+    {
+      "rank": 2082164,
+      "name": 849406064,
+      "pts": 204,
+      "villages": 85
+    },
+    {
+      "rank": 2016032,
+      "name": 849401159,
+      "pts": 228,
+      "villages": 38
+    },
+    {
+      "rank": 2003547,
+      "name": 9745307,
+      "pts": 205,
+      "villages": 72
+    },
+    {
+      "rank": 1996170,
+      "name": 849081345,
+      "pts": 217,
+      "villages": 91
+    },
+    {
+      "rank": 1928407,
+      "name": 849409078,
+      "pts": 173,
+      "villages": 197
+    },
+    {
+      "rank": 1906967,
+      "name": 11169179,
+      "pts": 203,
+      "villages": 85
+    },
+    {
+      "rank": 1902756,
+      "name": 849410499,
+      "pts": 200,
+      "villages": 200
+    },
+    {
+      "rank": 1859845,
+      "name": 849402981,
+      "pts": 193,
+      "villages": 91
+    },
+    {
+      "rank": 1855571,
+      "name": 849383137,
+      "pts": 187,
+      "villages": 91
+    },
+    {
+      "rank": 1848459,
+      "name": 10488678,
+      "pts": 187,
+      "villages": 200
+    },
+    {
+      "rank": 1756965,
+      "name": 11339168,
+      "pts": 201,
+      "villages": 217
+    },
+    {
+      "rank": 1756274,
+      "name": 849195983,
+      "pts": 195,
+      "villages": 197
+    },
+    {
+      "rank": 1733371,
+      "name": 10884885,
+      "pts": 195,
+      "villages": 0
+    },
+    {
+      "rank": 1732818,
+      "name": 849110944,
+      "pts": 192,
+      "villages": 91
+    },
+    {
+      "rank": 1709781,
+      "name": 384308,
+      "pts": 167,
+      "villages": 197
+    },
+    {
+      "rank": 1707392,
+      "name": 11379141,
+      "pts": 164,
+      "villages": 41
+    },
+    {
+      "rank": 1695148,
+      "name": 11253348,
+      "pts": 216,
+      "villages": 60
+    }
+  ],
+  "tribes": [
+    {
+      "rank": 24796323,
+      "name": 72,
+      "tag": "Koh Lanta Legend",
+      "pts": 10,
+      "villages": 24796323
+    },
+    {
+      "rank": 22303652,
+      "name": 60,
+      "tag": "The Feta Federation",
+      "pts": 10,
+      "villages": 22303652
+    },
+    {
+      "rank": 21725957,
+      "name": 85,
+      "tag": "Excidium X",
+      "pts": 10,
+      "villages": 21725957
+    },
+    {
+      "rank": 19568308,
+      "name": 200,
+      "tag": "Apex Aeternum",
+      "pts": 10,
+      "villages": 19568308
+    },
+    {
+      "rank": 16175916,
+      "name": 91,
+      "tag": "AGAINST ALL ODDS",
+      "pts": 10,
+      "villages": 16175916
+    },
+    {
+      "rank": 13825895,
+      "name": 119,
+      "tag": "The Feta Province",
+      "pts": 7,
+      "villages": 13825895
+    },
+    {
+      "rank": 14367605,
+      "name": 197,
+      "tag": "Excidium Omega",
+      "pts": 10,
+      "villages": 14367605
+    },
+    {
+      "rank": 12477497,
+      "name": 38,
+      "tag": "National Institute of Rimming",
+      "pts": 10,
+      "villages": 12477497
+    },
+    {
+      "rank": 10013562,
+      "name": 148,
+      "tag": "AGAINST ALL ODDS..",
+      "pts": 10,
+      "villages": 10013562
+    },
+    {
+      "rank": 9463014,
+      "name": 41,
+      "tag": "Party Crashers",
+      "pts": 10,
+      "villages": 9463014
+    },
+    {
+      "rank": 4776478,
+      "name": 239,
+      "tag": "Barbarian Noblers",
+      "pts": 2,
+      "villages": 4776478
+    },
+    {
+      "rank": 3896997,
+      "name": 217,
+      "tag": "Crashing Parties.",
+      "pts": 6,
+      "villages": 3896997
+    },
+    {
+      "rank": 1384295,
+      "name": 221,
+      "tag": "non-committal rim cleaners",
+      "pts": 10,
+      "villages": 1384295
+    },
+    {
+      "rank": 870821,
+      "name": 236,
+      "tag": "Solo wars",
+      "pts": 1,
+      "villages": 870821
+    },
+    {
+      "rank": 462108,
+      "name": 14,
+      "tag": "Purple Reign",
+      "pts": 9,
+      "villages": 462108
+    },
+    {
+      "rank": 488642,
+      "name": 8,
+      "tag": "Kick Axe",
+      "pts": 10,
+      "villages": 488642
+    },
+    {
+      "rank": 377444,
+      "name": 133,
+      "tag": "Always Be Around Here",
+      "pts": 8,
+      "villages": 377444
+    },
+    {
+      "rank": 401456,
+      "name": 204,
+      "tag": ". ? . ? . Whatttt",
+      "pts": 3,
+      "villages": 401456
+    },
+    {
+      "rank": 390143,
+      "name": 21,
+      "tag": "Excidium Alpha",
+      "pts": 2,
+      "villages": 390143
+    },
+    {
+      "rank": 135747,
+      "name": 233,
+      "tag": "Keepers",
+      "pts": 9,
+      "villages": 135747
+    },
+    {
+      "rank": 89462,
+      "name": 178,
+      "tag": "Hell On Earth",
+      "pts": 10,
+      "villages": 89462
+    },
+    {
+      "rank": 77591,
+      "name": 185,
+      "tag": "EUROPE",
+      "pts": 8,
+      "villages": 77591
+    },
+    {
+      "rank": 62600,
+      "name": 1,
+      "tag": "+KNIGHTS-OF-CAMELOT+",
+      "pts": 8,
+      "villages": 62600
+    },
+    {
+      "rank": 68845,
+      "name": 226,
+      "tag": "Viking",
+      "pts": 6,
+      "villages": 68845
+    },
+    {
+      "rank": 17026,
+      "name": 6,
+      "tag": "The Savage Sun 2",
+      "pts": 4,
+      "villages": 17026
+    },
+    {
+      "rank": 14504,
+      "name": 143,
+      "tag": "Waffle House Warriors",
+      "pts": 3,
+      "villages": 14504
+    },
+    {
+      "rank": 19334,
+      "name": 234,
+      "tag": "team good news",
+      "pts": 3,
+      "villages": 19334
+    },
+    {
+      "rank": 11013,
+      "name": 228,
+      "tag": "We Come In Peace",
+      "pts": 2,
+      "villages": 11013
+    },
+    {
+      "rank": 4461,
+      "name": 237,
+      "tag": "Shadow Wolves",
+      "pts": 3,
+      "villages": 4461
+    },
+    {
+      "rank": 10562,
+      "name": 195,
+      "tag": "Peaceful Traders",
+      "pts": 1,
+      "villages": 10562
+    },
+    {
+      "rank": 11813,
+      "name": 34,
+      "tag": "The Savage Sun",
+      "pts": 4,
+      "villages": 11813
+    },
+    {
+      "rank": 4398,
+      "name": 138,
+      "tag": "Excidium Nova",
+      "pts": 1,
+      "villages": 4398
+    },
+    {
+      "rank": 14396,
+      "name": 241,
+      "tag": "The One",
+      "pts": 2,
+      "villages": 14396
+    },
+    {
+      "rank": 2157,
+      "name": 235,
+      "tag": "DREAM TEAM",
+      "pts": 1,
+      "villages": 2157
+    },
+    {
+      "rank": 2814,
+      "name": 232,
+      "tag": "Howdy",
+      "pts": 1,
+      "villages": 2814
+    },
+    {
+      "rank": 1020,
+      "name": 238,
+      "tag": "Legacy Fighting Aliance",
+      "pts": 1,
+      "villages": 1020
+    },
+    {
+      "rank": 1957,
+      "name": 240,
+      "tag": "Kill Apex",
+      "pts": 1,
+      "villages": 1957
+    },
+    {
+      "rank": 1803,
+      "name": 227,
+      "tag": "Milka",
+      "pts": 1,
+      "villages": 1803
+    },
+    {
+      "rank": 10426,
+      "name": 163,
+      "tag": "GIRLS ONLY",
+      "pts": 2,
+      "villages": 10426
+    },
+    {
+      "rank": 3186,
+      "name": 219,
+      "tag": "Cryptic",
+      "pts": 1,
+      "villages": 3186
+    },
+    {
+      "rank": 3542,
+      "name": 215,
+      "tag": "Misaka's wish",
+      "pts": 2,
+      "villages": 3542
+    },
+    {
+      "rank": 1141,
+      "name": 2,
+      "tag": "Gangsters",
+      "pts": 1,
+      "villages": 1141
+    },
+    {
+      "rank": 975,
+      "name": 125,
+      "tag": "Bang@",
+      "pts": 1,
+      "villages": 975
+    },
+    {
+      "rank": 5165,
+      "name": 63,
+      "tag": "Gutta boys",
+      "pts": 1,
+      "villages": 5165
+    },
+    {
+      "rank": 1505,
+      "name": 39,
+      "tag": "Legion",
+      "pts": 1,
+      "villages": 1505
+    },
+    {
+      "rank": 6673,
+      "name": 28,
+      "tag": "AGAINST ALL ODDS.",
+      "pts": 1,
+      "villages": 6673
+    },
+    {
+      "rank": 975,
+      "name": 19,
+      "tag": "Bang!",
+      "pts": 1,
+      "villages": 975
+    },
+    {
+      "rank": 999,
+      "name": 242,
+      "tag": "Looking for a Tribe",
+      "pts": 1,
+      "villages": 999
+    },
+    {
+      "rank": 999,
+      "name": 189,
+      "tag": "Gondorians",
+      "pts": 1,
+      "villages": 999
+    },
+    {
+      "rank": 0,
+      "name": 174,
+      "tag": "Tribe",
+      "pts": 1,
+      "villages": 0
+    }
+  ]
+}
